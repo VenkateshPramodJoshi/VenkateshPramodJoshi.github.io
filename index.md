@@ -18,19 +18,17 @@ Over the past year my research has centered around aligning cross-scale biomedic
 
 ## Research Experience
 
-<div style="display: flex; justify-content: space-between; align-items: baseline; gap: 1rem;">
+<div style="display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; margin-bottom: 1.5rem;">
   <span><strong>Graduate Research Assistant</strong>, AiMedLab</span>
   <span style="white-space: nowrap;"><strong>Nov. 2025 - present</strong></span>
 </div>
 
-
 ## Teaching Experience
 
-<div style="display: flex; justify-content: space-between; align-items: baseline; gap: 1rem;">
+<div style="display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; margin-bottom: 1.5rem;">
   <span><strong>Graduate Teaching Assistant</strong>, INFO-I 501</span>
   <span style="white-space: nowrap;"><strong>Jun. 2026 - Dec. 2026</strong></span>
 </div>
-
 
 ## News and Timeline
 
@@ -45,19 +43,17 @@ Over the past year my research has centered around aligning cross-scale biomedic
 - **Venkatesh Joshi, Yamlak Asrat Bogale, Swati Satturwar, Prateek Prasanna, Rakesh Shiradkar.** Glandular and stromal concept activations associated with Biochemical Recurrence in prostatectomy whole-slide images, *IEEE-ISBI 2027*.
 - **Venkatesh Joshi, Yamlak Asrat Bogale, Swati Satturwar, Prateek Prasanna, Rakesh Shiradkar.** Interpretable AI Model highlight stroma and gland concept activations on digitized H&E slides after Radical Prostatectomy prognostic of biochemical recurrence, *AUA 2027*.
 
-
 ## Education
 
-<div style="display: flex; justify-content: space-between; align-items: baseline; gap: 1rem;">
+<div style="display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; margin-bottom: 0.5rem;">
   <span><strong>M.S in Bioinformatics</strong>, Indiana University Purdue University Indianapolis</span>
   <span style="white-space: nowrap;">2025 - 2027</span>
 </div>
 
-<div style="display: flex; justify-content: space-between; align-items: baseline; gap: 1rem;">
+<div style="display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; margin-bottom: 1.5rem;">
   <span><strong>B.Tech and M.Tech in Biotechnology and Biochemical Engineering</strong>, Indian Institute of Technology, Kharagpur</span>
   <span style="white-space: nowrap;">2015 - 2020</span>
 </div>
-
 
 ## Links
 
