@@ -4,9 +4,9 @@ layout: homepage
 
 ## About
 
-I am a master's student in Department of Biomedical Engineering and Informatics at Luddy School of Informatics, Computing and Engineering, Indianapolis, working with [Prof. Rakesh Shiradkar](https://luddy.indianapolis.iu.edu/people/rakesh-shiradkar.html) on mutlimodal integration of clinical data for prostate cancer prognosis.
+I am a master's student in Department of Biomedical Engineering and Informatics at Luddy School of Informatics, Computing and Engineering, Indianapolis, working with [Prof. Rakesh Shiradkar](https://luddy.indianapolis.iu.edu/people/rakesh-shiradkar.html) on mutlimodal integration of clinical data for prostate cancer(PCa) prognosis.
 
-Over the past year my research has centered around representation of multiple modalities in a single latent embedding space to improve prostate cancer recurrence prediction. I am specially interested in understanding how the multimodal representation of various clinical data in a single latent embedding space could help us map chronic illness behaviour from macro to a micro scale thereby improving clinical outcomes.
+Over the past year my research has centered around combining multiple modalities in a shared space to improve PCa recurrence prediction. I am specially interested in understanding how the multimodal representation of various clinical data in a single latent embedding space could help us map chronic illness behaviour from macro to a micro scale thereby improving clinical outcomes.
 
 ## Research Interests
 
