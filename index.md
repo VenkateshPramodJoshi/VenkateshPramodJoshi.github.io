@@ -18,7 +18,7 @@ Over the past year my research has centered around aligning cross-scale biomedic
 
 ## Research Experience
 
-- **Graduate Research Assistant**, AiMedLab&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;**Nov. 2025 - present**
+- **Graduate Research Assistant**, AiMedLab&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;**Nov. 2025 - present**
 
 ## Teaching Experience
 
@@ -42,8 +42,8 @@ Over the past year my research has centered around aligning cross-scale biomedic
 
 ## Education
 
-- **M.S in Bioinformatics**, Indiana University Purdue University Indianapolis, 2025 - 2027
-- **B.Tech and M.Tech in Biotechnology and Biochemical Engineering**, Indian Institute of Technology, Kharagpur, 2015 - 2020
+- **M.S in Bioinformatics**, Indiana University Purdue University Indianapolis&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; 2025 - 2027
+- **B.Tech and M.Tech in Biotechnology and Biochemical Engineering**, Indian Institute of Technology, Kharagpur&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;2015 - 2020
 
 ## Links
 - [Poster Presentation: IU Cancer Research Day, Poster #122](https://cancer.iu.edu/pdf/crd/abstracts/2026_crd_abstract_book.pdf)
