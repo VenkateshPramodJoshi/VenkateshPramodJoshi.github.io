@@ -13,7 +13,7 @@ Over the past year my research has centered around combining multiple modalities
 - **Multimodal Imaging–Omics Integration**
 - **Prognostic Modelling**                                         
 - **Causal Inference**
-- **Spatial Omics**
+- **Spatial omics**
 - **Multimodal Representation Learning**
 
 ## Research Experience
