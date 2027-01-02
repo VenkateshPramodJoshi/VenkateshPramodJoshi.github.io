@@ -18,11 +18,14 @@ Over the past year my research has centered around aligning cross-scale biomedic
 
 ## Research Experience
 
-- **Graduate Research Assistant**, AiMedLab — **Nov. 2025 - present**
+- **Graduate Research Assistant**, AiMedLab
+<div align="right"><b>Nov. 2025 - present</b></div>
 
 ## Teaching Experience
 
-- **Graduate Teaching Assistant**, INFO-I 501 — **Jun. 2026 - Dec. 2026**
+- **Graduate Teaching Assistant**, INFO-I 501
+<div align="right"><b>Jun. 2026 - Dec. 2026</b></div>
+
 
 ## News and Timeline
 
